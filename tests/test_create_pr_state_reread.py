@@ -6,7 +6,7 @@ the caller no way to tell whether a PR had been created.
 
 Retrying is not the answer and must not become one -- POST is deliberately
 excluded from retries because retrying a create produced duplicate issues
-#256 and #257 on claude-workflow-engine from a single call. Reading the state
+#256 and #257 on ai-native-sdlc-engine from a single call. Reading the state
 back is safe; retrying a non-idempotent write is not.
 
 Windows-safe: ASCII only.

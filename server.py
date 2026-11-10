@@ -608,7 +608,7 @@ def github_create_pr(
             # head/base. GitHub returns 5xx to the first POST for some
             # requests; a retry would get the real answer, but retrying a
             # create is exactly what produced duplicate issues #256/#257 on
-            # claude-workflow-engine. Reading the state is safe; retrying is
+            # ai-native-sdlc-engine. Reading the state is safe; retrying is
             # not.
             existing = _find_open_pr(repo, head, base)
             if existing is not None:
